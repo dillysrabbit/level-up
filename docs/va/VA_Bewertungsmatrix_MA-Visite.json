@@ -1,0 +1,585 @@
+{
+ "titel": "Bewertungsmatrix MA-Visite",
+ "ersteller": "PDL MHS",
+ "freigabe": "",
+ "datum": "",
+ "lfd_nr": "",
+ "version": "01",
+ "abschnitte": {
+  "ziele": [
+   "Die Bewertungsmatrix stellt sicher, dass der Kompetenzstand von Mitarbeitenden in der Pflege bei Mitarbeitervisiten einheitlich, nachvollziehbar und über die Zeit vergleichbar eingeschätzt wird.",
+   "Sie ist eine **Entwicklungsskala, keine Schulnote**: Stufe 1 bedeutet nicht „schlecht“, sondern einen frühen Entwicklungsstand (z. B. in der Einarbeitung). Je höher die Stufe, desto eigenständiger und sicherer das Handeln. Die Einschätzung ist Grundlage für Stärken, Entwicklungsfelder und vereinbarte Entwicklungsziele."
+  ],
+  "geltungsbereich": [
+   "Gilt für alle Mitarbeitervisiten in der Pflege des Maria-Hötte-Stifts.",
+   {
+    "bullets": [
+     "**Fachkraft-Visite:** Pflegefachkräfte (QS 3)",
+     "**Hilfskraft-Visite:** Hilfskräfte (QS 1) und Assistenzkräfte (QS 2)"
+    ]
+   },
+   "Verteiler: Pflegedienstleitung, Wohnbereichsleitungen."
+  ],
+  "verantwortung": [
+   {
+    "table": {
+     "header": [
+      "Funktion",
+      "Aufgabe"
+     ],
+     "breiten": [
+      2500,
+      6566
+     ],
+     "rows": [
+      [
+       "Pflegedienstleitung",
+       "Verantwortet Matrix und Skala, stellt die einheitliche Anwendung sicher, pflegt den Kompetenzkatalog."
+      ],
+      [
+       "Visitierende Leitung (PDL, WBL)",
+       "Führt die Visite durch, schätzt jede beobachtete Kompetenz anhand der Beobachtungspunkte ein, bespricht das Ergebnis mit der/dem Mitarbeitenden und dokumentiert es."
+      ],
+      [
+       "Mitarbeitende",
+       "Nehmen an Visite und Auswertungsgespräch teil und wirken an der Vereinbarung von Entwicklungszielen mit."
+      ]
+     ]
+    }
+   }
+  ],
+  "vorgehensweise": [
+   {
+    "h2": "Bewertungsskala"
+   },
+   "Für beide Visiten-Typen gilt dieselbe fünfstufige Skala:",
+   {
+    "table": {
+     "header": [
+      "Stufe",
+      "Bezeichnung",
+      "Beschreibung"
+     ],
+     "breiten": [
+      900,
+      2000,
+      6166
+     ],
+     "rows": [
+      [
+       "1",
+       "**Einarbeitung**",
+       "Benötigt noch Anleitung und enge Begleitung"
+      ],
+      [
+       "2",
+       "**Grundlagen**",
+       "Führt Aufgaben mit Unterstützung sicher aus"
+      ],
+      [
+       "3",
+       "**Sicher**",
+       "Arbeitet selbstständig und zuverlässig"
+      ],
+      [
+       "4",
+       "**Routiniert**",
+       "Handelt eigenverantwortlich, auch in komplexen Lagen"
+      ],
+      [
+       "5",
+       "**Vorbild**",
+       "Expertenniveau, kann andere anleiten und schulen"
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Anwendung"
+   },
+   {
+    "bullets": [
+     "Der Visiten-Typ ergibt sich aus der Qualifikation: QS 3 → Fachkraft-Matrix, QS 1 und QS 2 → Hilfskraft-Matrix.",
+     "Je Kompetenz wird genau eine Stufe (1–5) angekreuzt. Die Beobachtungspunkte sind Leithinweise für die Einschätzung, keine Einzelbewertungen.",
+     "Kompetenzen, die in der Visite nicht beobachtet wurden, bleiben ohne Bewertung.",
+     "Ergänzend werden Beobachtungen, Stärken, Entwicklungsfelder und das gemeinsame Fazit festgehalten; daraus werden Entwicklungsziele mit Maßnahmen und Frist abgeleitet.",
+     "Anlässe der Visite: Routine, Einarbeitung, anlassbezogen, Jahresgespräch."
+    ]
+   },
+   {
+    "h2": "Matrix Fachkraft-Visite (QS 3)"
+   },
+   "**Fachkompetenz** – Pflegefachliches Wissen und Können in der direkten Versorgung.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Grundpflege & Mobilisation**\nKörperpflege, Lagerung, Prophylaxen, Bewegungsförderung",
+       "– Führt Körperpflege ressourcenorientiert durch (aktivierend, nicht „über den Kopf hinweg“)\n– Wendet Transfer-/Kinästhetik-Prinzipien rücken- und bewohnerschonend an\n– Setzt Prophylaxen (Dekubitus, Kontraktur, Sturz) situationsgerecht um",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Behandlungspflege**\nVerbände, Injektionen, Vitalzeichen, ärztliche Anordnungen",
+       "– Führt ärztliche Anordnungen korrekt und nachvollziehbar aus\n– Misst und interpretiert Vitalzeichen, reagiert angemessen auf Abweichungen\n– Arbeitet bei invasiven Maßnahmen sicher und steril",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Medikamentenmanagement**\nStellen, Gabe, 6-R-Regel, BtM, Dokumentation",
+       "– Hält die 6-R-Regel konsequent ein\n– Stellt/verabreicht Medikamente sicher, inkl. korrekter BtM-Handhabung\n– Erkennt Wechsel-/Nebenwirkungen und meldet sie",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Wundversorgung & -dokumentation**\nWundbeurteilung, Versorgung, Verlauf",
+       "– Beurteilt Wunden systematisch (Größe, Exsudat, Wundrand)\n– Wählt die Versorgung gemäß Standard/Anordnung\n– Dokumentiert den Wundverlauf lückenlos (inkl. Fotodoku, falls vorgesehen)",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Hygiene & Infektionsschutz**\nStandards, Schutzausrüstung, Arbeitssicherheit",
+       "– Setzt Händehygiene zu den „5 Momenten“ korrekt um\n– Nutzt Schutzausrüstung situationsgerecht\n– Hält Standards bei Isolation/multiresistenten Keimen ein",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Notfall- & Risikomanagement**\nKritische Situationen erkennen, Sturz-/Dekubitusrisiko steuern",
+       "– Erkennt kritische Zustandsveränderungen früh (z.B. Exsikkose, Delir, Sturzfolgen)\n– Handelt im Notfall strukturiert und priorisiert\n– Steuert Risiken proaktiv über Assessments",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   "**Methodenkompetenz** – Strukturiertes, prozesshaftes und rechtssicheres Arbeiten.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Pflegeprozess & -planung**\nAnamnese, Planung, Evaluation, Maßnahmen ableiten",
+       "– Leitet Maßnahmen nachvollziehbar aus dem Assessment ab\n– Formuliert Ziele konkret und überprüfbar\n– Evaluiert die Planung regelmäßig und passt sie an",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Pflegedokumentation**\nVollständig, sachlich, zeitnah, rechtssicher",
+       "– Dokumentiert zeitnah, sachlich und fallbezogen\n– Wählt die korrekte Eintragskategorie / verknüpft mit der Planung\n– Dokumentation ist widerspruchsfrei zur durchgeführten Pflege",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Arbeitsorganisation & Delegation**\nPrioritäten, Zeitmanagement, sichere Delegation an Hilfskräfte",
+       "– Setzt Prioritäten sinnvoll, auch bei hoher Belastung\n– Delegiert klar, adressatengerecht und kontrolliert das Ergebnis\n– Übergaben sind strukturiert und vollständig",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   "**Sozial-kommunikative Kompetenz** – Beziehung zu Bewohnern, Angehörigen und im Team.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Beziehung zu Bewohner:innen**\nEmpathie, Wertschätzung, Bedürfnisorientierung",
+       "– Begegnet Bewohner:innen wertschätzend und auf Augenhöhe\n– Achtet auf Intimsphäre, kündigt Handlungen an, holt Zustimmung ein\n– Geht individuell auf Biografie/Bedürfnisse ein",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Angehörigenarbeit**\nKommunikation, Beratung, Deeskalation",
+       "– Informiert verständlich und proaktiv\n– Bleibt in Konfliktsituationen sachlich und deeskalierend\n– Wahrt professionelle Grenzen (Datenschutz, Zuständigkeit)",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Team & Anleitung**\nKooperation, Anleiten von Hilfskräften, Feedback",
+       "– Leitet Hilfskräfte/Azubis verständlich und geduldig an\n– Gibt konstruktives Feedback und nimmt es an\n– Kooperiert verlässlich und teilt Wissen",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   "**Personale Kompetenz** – Selbststeuerung, Haltung und Weiterentwicklung.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Eigenverantwortung**\nSelbstständigkeit, Verlässlichkeit, Entscheidungsfreude",
+       "– Trifft im Rahmen der Kompetenz eigenständig tragfähige Entscheidungen\n– Übernimmt Verantwortung für Ergebnisse, auch bei Fehlern",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Belastbarkeit & Resilienz**\nUmgang mit Stress und Verantwortung",
+       "– Bleibt in Stresssituationen handlungsfähig und ruhig\n– Erkennt eigene Grenzen und holt rechtzeitig Unterstützung",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Lern- & Reflexionsbereitschaft**\nOffenheit für Feedback und Weiterbildung",
+       "– Reflektiert eigenes Handeln kritisch\n– Setzt Fortbildungsinhalte in die Praxis um",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Matrix Hilfskraft-Visite (QS 1 und QS 2)"
+   },
+   "**Grundpflege & Unterstützung** – Sichere, würdevolle Unterstützung im Alltag.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Körperpflege & Unterstützung**\nWaschen, Kleiden, Toilettengang – ressourcenorientiert",
+       "– Unterstützt aktivierend und fördert vorhandene Fähigkeiten\n– Achtet auf Intimsphäre, Wärme und Wohlbefinden\n– Beachtet individuelle Gewohnheiten/Vorlieben",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Mobilisation & Lagerung**\nTransfer, Bewegungsförderung, Unterstützung bei Prophylaxen",
+       "– Führt Transfers sicher und schonend durch\n– Unterstützt Lagerungen/Positionswechsel nach Vorgabe\n– Animiert zu Bewegung im Alltag",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Ernährung & Flüssigkeit**\nHilfe beim Essen/Trinken, auf ausreichende Zufuhr achten",
+       "– Reicht Essen/Trinken geduldig und aspirationssicher an\n– Achtet auf ausreichende Trinkmenge, erkennt Auffälligkeiten\n– Beachtet Kostformen (z.B. passiert, Diät)",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Hygiene im Alltag**\nHändehygiene, saubere Arbeitsweise, Schutzausrüstung",
+       "– Setzt Händehygiene korrekt um\n– Arbeitet sauber (Schmutzwäsche, Flächen, Hilfsmittel)\n– Nutzt Schutzausrüstung situationsgerecht",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   "**Beobachten & Melden** – Veränderungen wahrnehmen und sicher an die Fachkraft weitergeben.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Beobachten von Veränderungen**\nHaut, Verhalten, Appetit, Allgemeinzustand wahrnehmen",
+       "– Nimmt Veränderungen an Haut, Verhalten, Appetit, Allgemeinzustand wahr\n– Erkennt Schmerzäußerungen (auch nonverbale)",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Melden & Weitergeben**\nAuffälligkeiten zeitnah und klar an die Fachkraft berichten",
+       "– Meldet Auffälligkeiten zeitnah und vollständig an die Fachkraft\n– Schätzt selbst ein, was dringlich ist",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Korrekte Anwendung des Berichteblattes**\nKorrekte Auswahl der Berichtskategorie; sachlich, vollständig und zeitnah dokumentieren",
+       "– Wählt die korrekte Berichtskategorie\n– Dokumentiert sachlich, konkret und zeitnah\n– Trägt im richtigen Bewohnerprofil ein",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Umgang mit Risiken**\nSturz-, Dekubitus-, Dehydrationszeichen erkennen und melden",
+       "– Erkennt Sturz-, Dekubitus-, Dehydrationszeichen und meldet sie\n– Handelt im Rahmen der eigenen Kompetenz richtig (z.B. Notruf absetzen)",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   "**Sozial-kommunikative Kompetenz** – Beziehung zu Bewohnern, Angehörigen und im Team.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Beziehung & Kommunikation**\nEmpathie, Wertschätzung, geduldiger Umgang",
+       "– Begegnet Bewohner:innen freundlich, geduldig, wertschätzend\n– Kündigt Handlungen an und kommuniziert verständlich",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Umgang mit Angehörigen**\nFreundlich, hilfsbereit, Grenzen kennen",
+       "– Tritt freundlich und hilfsbereit auf\n– Kennt Grenzen und verweist bei Bedarf an die Fachkraft",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Teamarbeit**\nZusammenarbeit, Absprachen einhalten, Übergaben",
+       "– Hält Absprachen ein und arbeitet zuverlässig zu\n– Gibt relevante Infos in der Übergabe weiter",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   },
+   "**Personale Kompetenz** – Haltung, Zuverlässigkeit und Lernbereitschaft.",
+   {
+    "table": {
+     "header": [
+      "Kompetenz",
+      "Beobachtungspunkte",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "breiten": [
+      2800,
+      4266,
+      400,
+      400,
+      400,
+      400,
+      400
+     ],
+     "rows": [
+      [
+       "**Zuverlässigkeit & Pünktlichkeit**\nVerlässliche Aufgabenerfüllung, Absprachen",
+       "– Erfüllt übertragene Aufgaben verlässlich und vollständig\n– Ist pünktlich und meldet Ausfälle rechtzeitig",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Sorgfalt & Hygienebewusstsein**\nGewissenhaftes, sicheres Arbeiten",
+       "– Arbeitet gewissenhaft und sicher\n– Hält sich konsequent an Hygiene-/Sicherheitsregeln",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "**Lernbereitschaft**\nOffenheit für Anleitung und Feedback",
+       "– Nimmt Anleitung und Feedback offen an\n– Setzt Rückmeldungen sichtbar um",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ]
+    }
+   }
+  ],
+  "mitgeltende_unterlagen": [
+   {
+    "bullets": [
+     "LevelUp – digitale Dokumentation der Mitarbeitervisiten (Kompetenz-Check, Ziele und Maßnahmen)"
+    ]
+   }
+  ]
+ }
+}
